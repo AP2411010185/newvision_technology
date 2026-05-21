@@ -3,6 +3,7 @@ import {
   Plus, Edit, Trash2, ShieldCheck, DollarSign, Package, Users, AlertTriangle, 
   X, Save, FileText, Calendar, RefreshCw 
 } from 'lucide-react';
+import { API_URL } from '../config';
 
 export default function AdminPortal({ user, showToast }) {
   const [analytics, setAnalytics] = useState(null);
@@ -28,7 +29,7 @@ export default function AdminPortal({ user, showToast }) {
     setLoading(true);
     const token = localStorage.getItem('cctv_token');
     try {
-      const response = await fetch('http://localhost:5000/api/admin/dashboard', {
+      const response = await fetch(`${API_URL}/api/admin/dashboard`, {
         headers: { 'Authorization': `Bearer ${token}` }
       });
       if (!response.ok) throw new Error('Unauthorized or server error');
@@ -89,8 +90,8 @@ export default function AdminPortal({ user, showToast }) {
     };
 
     const url = editingProduct 
-      ? `http://localhost:5000/api/products/${editingProduct.id}` 
-      : 'http://localhost:5000/api/products';
+      ? `${API_URL}/api/products/${editingProduct.id}` 
+      : `${API_URL}/api/products`;
       
     const method = editingProduct ? 'PUT' : 'POST';
 
@@ -122,7 +123,7 @@ export default function AdminPortal({ user, showToast }) {
     
     const token = localStorage.getItem('cctv_token');
     try {
-      const response = await fetch(`http://localhost:5000/api/products/${productId}`, {
+      const response = await fetch(`${API_URL}/api/products/${productId}`, {
         method: 'DELETE',
         headers: { 'Authorization': `Bearer ${token}` }
       });
@@ -148,7 +149,7 @@ export default function AdminPortal({ user, showToast }) {
 
     const token = localStorage.getItem('cctv_token');
     try {
-      const response = await fetch(`http://localhost:5000/api/products/${productId}`, {
+      const response = await fetch(`${API_URL}/api/products/${productId}`, {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',

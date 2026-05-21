@@ -4,6 +4,7 @@ import {
   Trash2, X, FileText, CheckCircle, Package, ArrowUpDown, RefreshCw, Printer 
 } from 'lucide-react';
 import SecurityLogo from './SecurityLogo';
+import { API_URL } from '../config';
 
 export default function UserPortal({ user, onLogout, showToast }) {
   const [products, setProducts] = useState([]);
@@ -22,7 +23,7 @@ export default function UserPortal({ user, onLogout, showToast }) {
   const fetchProducts = async () => {
     setLoading(true);
     try {
-      const response = await fetch('http://localhost:5000/api/products');
+      const response = await fetch(`${API_URL}/api/products`);
       if (!response.ok) throw new Error('Failed to load products');
       const data = await response.json();
       setProducts(data);
@@ -36,7 +37,7 @@ export default function UserPortal({ user, onLogout, showToast }) {
   const fetchOrders = async () => {
     const token = localStorage.getItem('cctv_token');
     try {
-      const response = await fetch('http://localhost:5000/api/orders', {
+      const response = await fetch(`${API_URL}/api/orders`, {
         headers: { 'Authorization': `Bearer ${token}` }
       });
       if (!response.ok) throw new Error('Failed to load orders');
@@ -120,7 +121,7 @@ export default function UserPortal({ user, onLogout, showToast }) {
     const token = localStorage.getItem('cctv_token');
     
     try {
-      const response = await fetch('http://localhost:5000/api/orders', {
+      const response = await fetch(`${API_URL}/api/orders`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -700,7 +701,7 @@ export default function UserPortal({ user, onLogout, showToast }) {
                 </h2>
                 <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginTop: '4px' }}>
                   Security & Surveillance Solutions<br />
-                  Chowk Bazar Road, Opp. Mummy Daddy, IN<br />
+                  Chowk Bazar Road, Opp. Mummy Daddy, Srikakulam, AP, India<br />
                   Support: billing@newvisiontech.com
                 </p>
               </div>

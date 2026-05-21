@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Eye, EyeOff, UserPlus, LogIn, Lock, Mail, Terminal, Cpu } from 'lucide-react';
 import SecurityLogo from './SecurityLogo';
+import { API_URL } from '../config';
 
 export default function Login({ onLoginSuccess, showToast }) {
   const [isLogin, setIsLogin] = useState(true);
@@ -58,7 +59,7 @@ export default function Login({ onLoginSuccess, showToast }) {
     const body = isLogin ? { email, password } : { username, email, password };
 
     try {
-      const response = await fetch(`http://localhost:5000${endpoint}`, {
+      const response = await fetch(`${API_URL}${endpoint}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(body)

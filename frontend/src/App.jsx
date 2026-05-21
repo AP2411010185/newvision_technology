@@ -4,6 +4,7 @@ import SecurityLogo from './components/SecurityLogo';
 import Login from './components/Login';
 import UserPortal from './components/UserPortal';
 import AdminPortal from './components/AdminPortal';
+import { API_URL } from './config';
 
 export default function App() {
   const [user, setUser] = useState(null);
@@ -36,7 +37,7 @@ export default function App() {
 
   const checkServerHealth = async () => {
     try {
-      const response = await fetch('http://localhost:5000/api/health');
+      const response = await fetch(`${API_URL}/api/health`);
       if (response.ok) {
         setServerOnline(true);
       } else {
@@ -176,10 +177,10 @@ export default function App() {
             marginBottom: '20px'
           }}>
             <p style={{ color: 'var(--accent-danger)', fontSize: '0.9rem', fontWeight: 600 }}>
-              CRITICAL ERROR: Express Backend Server appears to be offline on http://localhost:5000.
+              CRITICAL ERROR: Express Backend Server appears to be offline on {API_URL}.
             </p>
             <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginTop: '4px' }}>
-              Ensure to boot the backend by executing `npm run dev` or `node server.js` inside the `backend` folder.
+              Ensure to boot the backend by executing `npm run dev` or `node server.js` inside the `backend` folder, or verify your deployment configuration.
             </p>
           </div>
         )}
