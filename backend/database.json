@@ -1,0 +1,274 @@
+{
+  "users": [
+    {
+      "id": "u_admin",
+      "username": "Security Director",
+      "email": "admin@cctv.com",
+      "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "role": "admin",
+      "createdAt": "2026-05-20T16:00:09.507Z"
+    },
+    {
+      "id": "u_user1",
+      "username": "Newvision User",
+      "email": "user@cctv.com",
+      "password": "e606e38b0d8c19b24cf0ee3808183162ea7cd63ff7912dbb22b5e803286b4446",
+      "role": "user",
+      "createdAt": "2026-05-20T16:00:09.508Z"
+    },
+    {
+      "id": "u_1779293002527",
+      "username": "bvk",
+      "email": "bvk@gmail.com",
+      "password": "d3a72cb0bcccfc35ace626208a0e1344675d7958478d698c67f80a75986d0de7",
+      "role": "user",
+      "createdAt": "2026-05-20T16:03:22.527Z"
+    },
+    {
+      "id": "u_1779293683938",
+      "username": "lakshmi",
+      "email": "lak@gmail.com",
+      "password": "a73cae7da3988b6aa1e080a47a7ec5b91d056c3d2e9e3ca93cc43f63cc47decb",
+      "role": "user",
+      "createdAt": "2026-05-20T16:14:43.938Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "CCTV Security Systems (4 Cam Kit)",
+      "description": "Full setup including 4 HD security cameras (CP Plus/Hikvision/Samsung/Panasonic), 4-Channel DVR, power supply adapters, and 90m coaxial cables.",
+      "price": 13500,
+      "quantity": 19,
+      "soldCount": 7,
+      "category": "CCTV Systems",
+      "imageUrl": "https://images.unsplash.com/photo-1557862921-37829c790f19?auto=format&fit=crop&w=400&q=80",
+      "features": [
+        "4 Cameras + DVR",
+        "Mobile App Remote View",
+        "High-Definition Night Vision",
+        "Full Cable Kit Included"
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "Single Camera (Dome/Bullet)",
+      "description": "Single high-performance indoor Dome or outdoor Bullet camera with infrared night vision. Supports CP Plus, Hikvision, and Samsung systems.",
+      "price": 1500,
+      "quantity": 45,
+      "soldCount": 18,
+      "category": "CCTV Systems",
+      "imageUrl": "https://images.unsplash.com/photo-1524055988636-43565a789004?auto=format&fit=crop&w=400&q=80",
+      "features": [
+        "2MP Full HD Resolution",
+        "IP66 Weatherproof (Bullet)",
+        "30m IR Range",
+        "Wide Angle Coverage"
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "Wireless CC TV Camera",
+      "description": "Robotic smart Wi-Fi camera with 360° pan-tilt, two-way audio talkback, motion tracking alerts, and local SD card storage slot.",
+      "price": 2200,
+      "quantity": 30,
+      "soldCount": 12,
+      "category": "Wireless",
+      "imageUrl": "https://images.unsplash.com/photo-1548345680-f5475ea5df84?auto=format&fit=crop&w=400&q=80",
+      "features": [
+        "360° Pan & Tilt",
+        "Wi-Fi Connected",
+        "Two-Way Audio Talk",
+        "Auto Motion Tracking"
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "Visiontek GSM Desk Phone",
+      "description": "Wireless tabletop GSM phone with SIM slot. Clear voice quality, SMS message board, built-in speakerphone, and emergency battery backup.",
+      "price": 3100,
+      "quantity": 15,
+      "soldCount": 4,
+      "category": "Telecom",
+      "imageUrl": "https://images.unsplash.com/photo-1520607117406-d2ca2a3e0f9b?auto=format&fit=crop&w=400&q=80",
+      "features": [
+        "SIM Slot Desk Phone",
+        "SMS Receiving/Sending",
+        "Speakerphone",
+        "FM Radio & Alarm"
+      ]
+    },
+    {
+      "id": "p5",
+      "name": "Aadhar Biometric Scanner",
+      "description": "RD Service registered USB fingerprint scanner. Perfect for Aadhar-enabled banking (AePS), KYC verifications, and digital signature portals.",
+      "price": 2400,
+      "quantity": 24,
+      "soldCount": 10,
+      "category": "Biometrics",
+      "imageUrl": "https://images.unsplash.com/photo-1628155930542-3c7a64e2c833?auto=format&fit=crop&w=400&q=80",
+      "features": [
+        "RD Service Ready",
+        "STQC Certified Sensor",
+        "USB Connectivity",
+        "Aadhar Portal Synced"
+      ]
+    },
+    {
+      "id": "p6",
+      "name": "Biometric Attendance System",
+      "description": "Wall-mounted corporate attendance device with fingerprint scanner, RFID card sensor, digital screen, and network Excel report downloading.",
+      "price": 5500,
+      "quantity": 9,
+      "soldCount": 4,
+      "category": "Biometrics",
+      "imageUrl": "https://images.unsplash.com/photo-1601524909162-be87252be298?auto=format&fit=crop&w=400&q=80",
+      "features": [
+        "1,000 Fingerprint Space",
+        "TCP/IP Network Port",
+        "RFID Card Reader",
+        "Excel Auto-Report"
+      ]
+    },
+    {
+      "id": "p7",
+      "name": "Intercom System Node",
+      "description": "PBX intercom receiver console. Connects office desks, multiple rooms, or security guard cabins for instant internal communications.",
+      "price": 4200,
+      "quantity": 12,
+      "soldCount": 2,
+      "category": "Intercom",
+      "imageUrl": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=400&q=80",
+      "features": [
+        "Caller ID Display",
+        "Flexible Room Paging",
+        "Door Opener Sync",
+        "Wall Mountable"
+      ]
+    },
+    {
+      "id": "p8",
+      "name": "Video Door Phone Set",
+      "description": "Dual unit smart set containing 7-inch indoor color LCD monitor and outdoor door bell camera station with night vision capabilities.",
+      "price": 8500,
+      "quantity": 7,
+      "soldCount": 2,
+      "category": "Intercom",
+      "imageUrl": "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=400&q=80",
+      "features": [
+        "7-inch Color Monitor",
+        "Hands-free Talk",
+        "Waterproof Door Bell",
+        "Clear Night View"
+      ]
+    },
+    {
+      "id": "p9",
+      "name": "Home Theater Projector",
+      "description": "High-definition multimedia LED projector with HDMI, USB inputs, built-in surround speakers, and manual focus adjustments.",
+      "price": 12500,
+      "quantity": 7,
+      "soldCount": 2,
+      "category": "Multimedia",
+      "imageUrl": "https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&w=400&q=80",
+      "features": [
+        "1080p Resolution Supported",
+        "HDMI/VGA/USB Ports",
+        "Dolby Audio Speaker",
+        "30,000 Hours Lamp Life"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "o1",
+      "userId": "u_user1",
+      "userEmail": "user@cctv.com",
+      "items": [
+        {
+          "productId": "p1",
+          "name": "CCTV Security Systems (4 Cam Kit)",
+          "price": 13500,
+          "quantity": 1
+        },
+        {
+          "productId": "p3",
+          "name": "Wireless CC TV Camera",
+          "price": 2200,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 15700,
+      "orderDate": "2026-05-18T14:30:00Z",
+      "invoiceNumber": "INV-2026-1001",
+      "status": "completed"
+    },
+    {
+      "id": "o2",
+      "userId": "u_user1",
+      "userEmail": "user@cctv.com",
+      "items": [
+        {
+          "productId": "p5",
+          "name": "Aadhar Biometric Scanner",
+          "price": 2400,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 4800,
+      "orderDate": "2026-05-19T09:15:00Z",
+      "invoiceNumber": "INV-2026-1002",
+      "status": "completed"
+    },
+    {
+      "id": "o_1779292925065",
+      "userId": "u_user1",
+      "userEmail": "user@cctv.com",
+      "items": [
+        {
+          "productId": "p5",
+          "name": "Aadhar Biometric Scanner",
+          "price": 2400,
+          "quantity": 1,
+          "subtotal": 2400
+        },
+        {
+          "productId": "p6",
+          "name": "Biometric Attendance System",
+          "price": 5500,
+          "quantity": 1,
+          "subtotal": 5500
+        },
+        {
+          "productId": "p1",
+          "name": "CCTV Security Systems (4 Cam Kit)",
+          "price": 13500,
+          "quantity": 1,
+          "subtotal": 13500
+        }
+      ],
+      "totalAmount": 21400,
+      "orderDate": "2026-05-20T16:02:05.065Z",
+      "invoiceNumber": "INV-2026-6751",
+      "status": "completed"
+    },
+    {
+      "id": "o_1779293750740",
+      "userId": "u_1779293683938",
+      "userEmail": "lak@gmail.com",
+      "items": [
+        {
+          "productId": "p8",
+          "name": "Video Door Phone Set",
+          "price": 8500,
+          "quantity": 1,
+          "subtotal": 8500
+        }
+      ],
+      "totalAmount": 8500,
+      "orderDate": "2026-05-20T16:15:50.740Z",
+      "invoiceNumber": "INV-2026-3962",
+      "status": "completed"
+    }
+  ]
+}

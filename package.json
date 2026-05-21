@@ -1,0 +1,11 @@
+{
+  "name": "cctv-ecommerce-root",
+  "version": "1.0.0",
+  "description": "Root orchestrator for CC Camera E-Commerce App",
+  "scripts": {
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "dev": "npx concurrently -k -p \"[{name}]\" -n \"Backend,Frontend\" -c \"cyan,magenta\" \"npm run backend\" \"npm run frontend\"",
+    "build": "npm run build --prefix frontend"
+  }
+}
